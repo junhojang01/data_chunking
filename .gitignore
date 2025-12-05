@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 가상환경
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 환경변수
+.env
+.env.local
+
+# 데이터베이스
+*.db
+*.sqlite3
+
+# 로그
+logs/
+*.log
+
+# 저장소 (대용량 파일)
+storage/uploads/*
+storage/converted/*
+storage/extracted/*
+storage/output/*
+
+# 저장소 디렉토리는 유지
+!storage/.gitkeep
+!storage/uploads/.gitkeep
+!storage/converted/.gitkeep
+!storage/extracted/.gitkeep
+!storage/output/.gitkeep
+
+# 테스트
+.pytest_cache/
+.coverage
+htmlcov/
+
+# macOS
+.DS_Store
+
+# 임시 파일
+*.tmp
+temp/
+tmp/
+
